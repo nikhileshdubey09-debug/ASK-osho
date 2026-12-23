@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ask Osho",
+  "description": "Seek, and the silence will answer. A minimalist, serene chat space for philosophical and spiritual reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
